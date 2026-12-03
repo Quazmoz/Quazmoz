@@ -1,7 +1,5 @@
 <div align="center">
 
-# Hi, I'm Quinn 👋
-
 ### AI Engineer · Automation Engineer · Product Builder
 
 I build **local AI infrastructure**, **agent systems**, **developer tooling**, **automation platforms**, and **production Android & Wear OS software**.
